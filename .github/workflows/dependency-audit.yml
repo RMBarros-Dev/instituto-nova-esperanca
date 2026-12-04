@@ -13,4 +13,4 @@ jobs:
         with:
           node-version: '22'
       - run: npm install --package-lock-only --ignore-scripts
-      - run: npm audit --json
+      - run: npm audit --audit-level=low --json
