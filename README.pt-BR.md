@@ -45,6 +45,8 @@
 
 Este repositório contém uma plataforma Web institucional com páginas organizadas por idioma, conteúdo em JSON, recursos de Progressive Web App (PWA) e scripts próprios para desenvolvimento, compilação e validação. A versão declarada no pacote é 7.4.0.
 
+Para apresentar o projeto sem depender de um deploy, siga a instalação local e use `npm run dev`. Consulte as [capturas do repositório](docs/screenshots/) como referência visual. Este README não informa uma URL pública de demonstração.
+
 A aplicação utiliza arquitetura de site estático multipágina. O conteúdo e os recursos de interface são distribuídos em arquivos do projeto; a estrutura documentada não indica uma aplicação backend de negócio ou banco de dados relacional associado.
 
 ## 02 · Contexto e objetivos
@@ -227,6 +229,8 @@ O projeto prioriza organização modular, separação de conteúdo e apresentaç
 ## 17 · Manutenção e contribuição
 
 Revise arquivos gerados antes de criar commits. Mantenha conteúdo localizado alinhado, teste navegação nos navegadores suportados e valide acessibilidade manualmente além das verificações automatizadas. Não publique afirmações institucionais não verificadas ou materiais de terceiros sem autorização.
+
+No pull request, descreva o motivo, os arquivos alterados e as verificações executadas. Prefira mudanças pequenas e não inclua credenciais, tokens ou dados pessoais.
 
 ## 18 · Licença e atribuição
 

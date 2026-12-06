@@ -44,6 +44,8 @@
 
 This repository contains a multilingual institutional website with localized page directories, JSON content, Progressive Web App resources and custom scripts for development, build and validation. The declared package version is 7.4.0.
 
+To present the project without relying on a deployment, follow the local installation instructions and run `npm run dev`. See the [repository screenshots](docs/screenshots/) for visual reference. This README does not identify a public demo URL.
+
 ## 02 · Purpose and Application Context
 
 The project is designed to organize and present institutional content on the Web. Its structure includes information about the institution, projects, impact, transparency, communication, volunteering and contact, with navigation across locales.
@@ -222,6 +224,8 @@ The project emphasizes modular organization, separation of content and presentat
 ## 17 · Maintenance and Contribution
 
 Review generated files before committing. Keep locale content aligned, test navigation in supported browsers, and verify accessibility manually in addition to automated checks. Do not publish unverified institutional claims or third-party materials without permission.
+
+In a pull request, describe why it is needed, which files changed and which checks you ran. Keep the change small and never include credentials, tokens or personal data.
 
 ## 18 · License and Attribution
 
