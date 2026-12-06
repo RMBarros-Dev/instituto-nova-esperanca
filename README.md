@@ -88,7 +88,7 @@ Directory presence demonstrates code organization, not independent validation of
 | Internationalization | Locale-specific JSON and localized pages |
 | Quality | Custom route, image, link, HTML, content, SEO, accessibility and i18n checks |
 
-Dependencies and scripts are defined in `package.json` and `package-lock.json`.
+Repository scripts are defined in `package.json`; the current manifest declares no dependencies.
 
 ## 06 · Architecture
 
@@ -136,7 +136,6 @@ The exact Node.js version is not declared in `package.json`; inspect dependencie
 ```bash
 git clone https://github.com/RMBarros-Dev/instituto-nova-esperanca.git
 cd instituto-nova-esperanca
-npm ci
 npm run dev
 ```
 
@@ -223,13 +222,15 @@ The project emphasizes modular organization, separation of content and presentat
 
 ## 17 · Maintenance and Contribution
 
+- [Contribution guide](CONTRIBUTING.md) · [Code of conduct](CODE_OF_CONDUCT.md) · [Private security reporting](SECURITY.md).
+
 Review generated files before committing. Keep locale content aligned, test navigation in supported browsers, and verify accessibility manually in addition to automated checks. Do not publish unverified institutional claims or third-party materials without permission.
 
 In a pull request, describe why it is needed, which files changed and which checks you ran. Keep the change small and never include credentials, tokens or personal data.
 
 ## 18 · License and Attribution
 
-No license file was found in the current repository tree. Do not assume that the code or materials are distributed under MIT or another open-source license; reuse requires permission from the rights holder. Third-party trademarks, names, documents, photographs and materials remain subject to their respective rights and permissions.
+The package manifest declares MIT, but no license file was found in the repository root. Do not assume that the code or materials are distributed under MIT or another open-source license; reuse requires permission from the rights holder. Third-party trademarks, names, documents, photographs and materials remain subject to their respective rights and permissions.
 
 
 ## Engineering Metrics
@@ -262,7 +263,7 @@ _Total measured source bytes: 2,218,226. Refreshed: 2026-12-06 13:36 UTC._
 | Dimension | Implemented evidence | Measurement boundary |
 |---|---|---|
 | Frontend | HTML5, modular CSS3, JavaScript and JSON content | Static multi-page website with localized page directories. |
-| Tooling | Node.js scripts, npm package and lockfile | Node.js is used for development/build tooling; no application backend is claimed. |
+| Tooling | Node.js scripts and npm package manifest | Node.js is used for development/build tooling; no application backend is claimed. |
 | PWA | Web App Manifest, icons and Service Worker | Runtime installation, cache and update behavior require browser testing. |
 | Localization | Locale-specific pages and JSON resources | Locale presence does not prove complete translation coverage. |
 | Quality checks | Custom route, image, link, HTML, content, SEO, accessibility and i18n checks | Automated heuristics do not certify WCAG conformance. |

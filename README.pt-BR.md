@@ -95,7 +95,7 @@ A presença de diretórios e módulos comprova a organização desses recursos n
 | Internacionalização | Arquivos JSON por localidade e páginas localizadas |
 | Qualidade | Scripts próprios para rotas, imagens, links, HTML, conteúdo, SEO, acessibilidade e i18n |
 
-Dependências e comandos estão definidos em `package.json` e `package-lock.json`.
+Os comandos estão definidos em `package.json`; o manifesto atual não declara dependências.
 
 ## 06 · Arquitetura
 
@@ -143,7 +143,6 @@ A versão exata do Node.js não está declarada em `package.json`; consulte as d
 ```bash
 git clone https://github.com/RMBarros-Dev/instituto-nova-esperanca.git
 cd instituto-nova-esperanca
-npm ci
 npm run dev
 ```
 
@@ -228,13 +227,15 @@ O projeto prioriza organização modular, separação de conteúdo e apresentaç
 
 ## 17 · Manutenção e contribuição
 
+- [Guia de contribuição](CONTRIBUTING.md) · [Código de conduta](CODE_OF_CONDUCT.md) · [Relato privado de segurança](SECURITY.md).
+
 Revise arquivos gerados antes de criar commits. Mantenha conteúdo localizado alinhado, teste navegação nos navegadores suportados e valide acessibilidade manualmente além das verificações automatizadas. Não publique afirmações institucionais não verificadas ou materiais de terceiros sem autorização.
 
 No pull request, descreva o motivo, os arquivos alterados e as verificações executadas. Prefira mudanças pequenas e não inclua credenciais, tokens ou dados pessoais.
 
 ## 18 · Licença e atribuição
 
-Não foi identificado um arquivo de licença na árvore atual do repositório. Portanto, não presuma que o código ou os materiais estejam sob MIT ou outra licença aberta; a reutilização depende de autorização do titular dos direitos. Marcas, nomes, documentos, fotografias e materiais de terceiros permanecem sujeitos aos respectivos direitos e autorizações.
+O manifesto do pacote declara MIT, mas não foi identificado um arquivo de licença na raiz do repositório. Portanto, não presuma que o código ou os materiais estejam sob MIT ou outra licença aberta; a reutilização depende de autorização do titular dos direitos. Marcas, nomes, documentos, fotografias e materiais de terceiros permanecem sujeitos aos respectivos direitos e autorizações.
 
 
 ## Métricas de Engenharia
@@ -267,7 +268,7 @@ _Total de bytes de código contabilizados: 2,218,226. Atualizado em: 2026-12-06 
 | Dimensão | Evidência implementada | Limite da medição |
 |---|---|---|
 | Frontend | HTML5, CSS3 modular, JavaScript e conteúdo JSON | Website multipágina estático com diretórios de páginas localizadas. |
-| Ferramentas | Scripts Node.js, pacote npm e lockfile | Node.js é utilizado nas ferramentas de desenvolvimento/build; não se declara backend de aplicação. |
+| Ferramentas | Scripts Node.js e manifesto do pacote npm | Node.js é utilizado nas ferramentas de desenvolvimento/build; não se declara backend de aplicação. |
 | PWA | Web App Manifest, ícones e Service Worker | Instalação, cache e atualização em runtime exigem testes em navegadores. |
 | Localização | Páginas e recursos JSON específicos por locale | Presença de locales não comprova cobertura completa das traduções. |
 | Verificações de qualidade | Checagens próprias de rotas, imagens, links, HTML, conteúdo, SEO, acessibilidade e i18n | Heurísticas automatizadas não certificam conformidade WCAG. |
